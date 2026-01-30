@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Dos - Vercel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #000;
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        /* NAV */
+        nav {
+            background: #ffffff;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            border-bottom: 1px solid #ddd;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #0070f3;
+        }
+
+        .btn {
+            background: #000;
+            color: white !important;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+        }
+
+        /* CONTENEDOR */
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        /* TARJETAS */
+        section {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            margin-bottom: 0.5rem;
+            color: #0070f3;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Página Dos</h1>
+        <p>Desplegada en Vercel</p>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#proyecto">Proyecto</a>
+        <a href="#contacto">Contacto</a>
+
+        <!-- CAMBIAR ESTA URL POR TU GITHUB PAGES -->
+        <a class="btn" href="https://TU-USUARIO.github.io/pagina-github/" target="_blank">
+            Volver a GitHub
+        </a>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main>
+
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>
+                Esta es la segunda página del proyecto,
+                alojada en Vercel y enlazada con GitHub Pages.
+            </p>
+        </section>
+
+        <section id="proyecto">
+            <h2>Proyecto</h2>
+            <p>
+                Vercel permite despliegues rápidos y automáticos,
+                ideal para proyectos modernos y escalables.
+            </p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Email: vercel@ejemplo.com</p>
+            <p>País: Colombia</p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 - Página Dos | Vercel</p>
+    </footer>
+
+</body>
+</html>
